@@ -1,0 +1,10 @@
+# local database, backups, logs (no secrets in git)
+/data/*
+!/data/.gitkeep
+# uploaded files
+/public/uploads/*
+!/public/uploads/.htaccess
+# test output
+/tests/last_*.json
+*.log
+*.bak*

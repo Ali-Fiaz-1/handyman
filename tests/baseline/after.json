@@ -1,0 +1,76 @@
+{
+    "\/index.php": {
+        "status": 200,
+        "title": "Handyman Service in Phoenix, AZ | Valley Fix Handyman",
+        "description": "Need a handyman in Phoenix? We fix doors, hang TVs, patch drywall, assemble furniture and clear your whole to do list. Free quotes, text us a photo.",
+        "h1": "The to do list you keep moving to next weekend. Done in one visit.",
+        "canonical": "http:\/\/127.0.0.1:8099\/",
+        "robots": "index, follow",
+        "og": 7,
+        "schema": "HomeAndConstructionBusiness",
+        "images": 12,
+        "img_missing_alt": 0,
+        "words": 1075
+    },
+    "\/services.php": {
+        "status": 200,
+        "title": "Handyman Services in Phoenix, AZ | Valley Fix Handyman",
+        "description": "Door repair, TV mounting, drywall patching, fixture swaps, furniture assembly and more across Phoenix, Scottsdale, Tempe and Mesa.",
+        "h1": "Handyman services across Phoenix and the Valley.",
+        "canonical": "http:\/\/127.0.0.1:8099\/services.php",
+        "robots": "index, follow",
+        "og": 7,
+        "schema": "HomeAndConstructionBusiness",
+        "images": 15,
+        "img_missing_alt": 0,
+        "words": 547
+    },
+    "\/about.php": {
+        "status": 200,
+        "title": "About | Valley Fix Handyman, Handyman in Phoenix, AZ",
+        "description": "Meet the small local crew behind Valley Fix Handyman. Honest prices, tidy work and fixes built for Arizona homes.",
+        "h1": "A small crew that treats your house like our own.",
+        "canonical": "http:\/\/127.0.0.1:8099\/about.php",
+        "robots": "index, follow",
+        "og": 7,
+        "schema": "HomeAndConstructionBusiness",
+        "images": 6,
+        "img_missing_alt": 0,
+        "words": 258
+    },
+    "\/contact.php": {
+        "status": 200,
+        "title": "Contact | Valley Fix Handyman, Handyman in Phoenix, AZ",
+        "description": "Request a free handyman quote in Phoenix, Scottsdale, Tempe, Mesa and nearby. Call or send a few details and photos.",
+        "h1": "Tell us what is broken.",
+        "canonical": "http:\/\/127.0.0.1:8099\/contact.php",
+        "robots": "index, follow",
+        "og": 7,
+        "schema": "HomeAndConstructionBusiness",
+        "images": 3,
+        "img_missing_alt": 0,
+        "words": 335
+    },
+    "\/thanks.php": {
+        "status": 200,
+        "title": "Thank you | Valley Fix Handyman",
+        "description": "We got your request.",
+        "h1": "Got it. We are on it.",
+        "canonical": "http:\/\/127.0.0.1:8099\/thanks.php",
+        "robots": "noindex, follow",
+        "og": 7,
+        "schema": "HomeAndConstructionBusiness",
+        "images": 1,
+        "img_missing_alt": 0,
+        "words": 108
+    },
+    "\/robots.txt": {
+        "status": 200
+    },
+    "\/sitemap.xml": {
+        "status": 200
+    },
+    "\/admin\/": {
+        "status": 302
+    }
+}
